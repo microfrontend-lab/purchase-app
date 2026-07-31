@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, useInRouterContext } from 'react-router';
 import PurchasePage from './pages/PurchasePage';
+import CompletePage from './pages/CompletePage';
 import { registerReactSingletonCheck } from './utils/reactSingletonCheck';
 import type { WidgetProps } from './types/widget';
 
@@ -11,6 +12,11 @@ function AppShell() {
   return (
     <Routes>
       <Route path="/" element={<PurchasePage />} />
+      {/* Stripe's return_url target after a redirect-based payment method
+          (3DS, etc). Driven entirely by ?session_id=, not wizard state, so
+          it's safe to land on directly or refresh — see
+          utils/checkoutReturn.ts. */}
+      <Route path="/complete" element={<CompletePage />} />
     </Routes>
   );
 }

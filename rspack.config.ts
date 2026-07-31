@@ -14,8 +14,7 @@ export default defineConfig({
     // remote loads from the portal's page, so a fixed prefix would resolve
     // chunk URLs (including CSS Module chunks) against the portal's own
     // origin instead of this app's, 404ing everything but remoteEntry.js
-    // itself. This app has a single route ("/"), so there's no nested
-    // deep-link case that would need a fixed prefix instead.
+    // itself.
     publicPath: 'auto',
     uniqueName: 'purchaseApp',
   },
@@ -62,6 +61,10 @@ export default defineConfig({
     new rspack.DefinePlugin({
       'process.env.API_MODE': JSON.stringify(process.env.API_MODE ?? 'mock'),
       'process.env.API_BASE_URL': JSON.stringify(process.env.API_BASE_URL ?? ''),
+      // Publishable key only — safe to ship in the bundle by design (unlike
+      // API_BASE_URL, this is not itself a value that grants access to
+      // anything; the secret key never leaves payments-api).
+      'process.env.STRIPE_PUBLISHABLE_KEY': JSON.stringify(process.env.STRIPE_PUBLISHABLE_KEY ?? ''),
     }),
     new ModuleFederationPlugin({
       name: 'purchaseApp',

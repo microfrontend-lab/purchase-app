@@ -1,0 +1,23 @@
+[
+  {
+    "id": "online_service",
+    "title": "Online Service",
+    "subtitle": "Access to multiplayer games",
+    "monthPrice": 1,
+    "yearPrice": 10
+  },
+  {
+    "id": "large_storage",
+    "title": "Larger storage",
+    "subtitle": "Extra 1TB of cloud save",
+    "monthPrice": 2,
+    "yearPrice": 20
+  },
+  {
+    "id": "custom_profile",
+    "title": "Customizable profile",
+    "subtitle": "Custom theme on your profile",
+    "monthPrice": 2,
+    "yearPrice": 15
+  }
+]

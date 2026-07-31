@@ -1,0 +1,23 @@
+[
+  {
+    "id": "arcade",
+    "title": "Arcade",
+    "monthPrice": 9,
+    "yearPrice": 100,
+    "icon": "arcade"
+  },
+  {
+    "id": "pro",
+    "title": "Pro",
+    "monthPrice": 12,
+    "yearPrice": 120,
+    "icon": "pro"
+  },
+  {
+    "id": "advanced",
+    "title": "Advanced",
+    "monthPrice": 15,
+    "yearPrice": 140,
+    "icon": "advanced"
+  }
+]

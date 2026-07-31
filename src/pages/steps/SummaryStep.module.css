@@ -77,3 +77,25 @@
   color: var(--purchase-color-accent);
   font-weight: var(--font-weight-bold);
 }
+
+.paymentContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+  width: min(100%, 34rem);
+}
+
+.cancelButton {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--purchase-color-muted);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+}
+
+.cancelButton:hover {
+  color: var(--purchase-color-ink);
+}
