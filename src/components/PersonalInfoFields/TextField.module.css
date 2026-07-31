@@ -1,0 +1,42 @@
+.container {
+  position: relative;
+  display: flex;
+  height: 4.5rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.labelRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.label {
+  color: var(--purchase-color-ink);
+  font-size: var(--font-size-sm);
+  text-transform: capitalize;
+}
+
+.error {
+  color: var(--purchase-color-danger);
+  font-size: var(--font-size-xs);
+}
+
+.input {
+  border-radius: var(--radius-md);
+  border: 1px solid var(--purchase-color-border);
+  background: var(--purchase-color-surface-alt);
+  height: 3rem;
+  width: 100%;
+  padding-left: var(--space-4);
+  font-size: var(--font-size-md);
+  color: var(--purchase-color-ink);
+}
+
+.inputError {
+  border-color: var(--purchase-color-danger);
+}

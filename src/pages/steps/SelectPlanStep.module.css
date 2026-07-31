@@ -1,0 +1,11 @@
+.list {
+  display: flex;
+  flex-direction: row;
+  gap: var(--space-4);
+}
+
+@media (width <= 700px) {
+  .list {
+    flex-direction: column;
+  }
+}

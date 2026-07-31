@@ -1,0 +1,79 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border-radius: var(--radius-md);
+  background: var(--purchase-color-surface);
+}
+
+.planRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.planInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+}
+
+.changeButton {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--purchase-color-muted);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+}
+
+.changeButton:hover {
+  color: var(--purchase-color-ink);
+}
+
+.planPrice {
+  font-weight: var(--font-weight-bold);
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--purchase-color-border);
+  opacity: 0.5;
+  width: 100%;
+}
+
+.addonRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.addonPrice {
+  color: var(--purchase-color-ink);
+}
+
+.totalRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 var(--space-6);
+}
+
+.totalPrice {
+  color: var(--purchase-color-accent);
+  font-weight: var(--font-weight-bold);
+}

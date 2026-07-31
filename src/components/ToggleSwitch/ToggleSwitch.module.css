@@ -1,0 +1,48 @@
+.content {
+  height: 3rem;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background: var(--purchase-color-surface);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+}
+
+.label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--purchase-color-muted);
+}
+
+.highlighted {
+  color: var(--purchase-color-ink);
+}
+
+.track {
+  position: relative;
+  width: 2.375rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--purchase-color-ink);
+  padding: 0;
+  cursor: pointer;
+}
+
+.thumb {
+  position: absolute;
+  top: 0.25rem;
+  left: 0.25rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: var(--radius-pill);
+  background: var(--purchase-color-surface-alt);
+  transition: transform 0.15s ease;
+}
+
+.track[data-state='right'] .thumb {
+  transform: translateX(1.125rem);
+}

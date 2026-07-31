@@ -1,0 +1,53 @@
+.main {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28.125rem;
+}
+
+@media (width <= 700px) {
+  .main {
+    width: 21.4375rem;
+  }
+}
+
+.header {
+  margin-bottom: 2.1875rem;
+}
+
+.header > * + * {
+  margin-top: var(--space-2);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.navigation {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prevButton {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: var(--purchase-color-muted);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+}
+
+.prevButton:hover {
+  color: var(--purchase-color-ink);
+}
+
+.prevButton[data-hidden] {
+  visibility: hidden;
+}

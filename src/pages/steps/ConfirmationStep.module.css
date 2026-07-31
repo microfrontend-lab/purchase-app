@@ -1,0 +1,19 @@
+.container {
+  width: 28.125rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-4);
+  text-align: center;
+}
+
+@media (width <= 700px) {
+  .container {
+    width: 21.4375rem;
+  }
+}
+
+.body {
+  margin-top: var(--space-2);
+}
